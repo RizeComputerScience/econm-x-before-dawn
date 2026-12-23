@@ -1,0 +1,35 @@
+<!doctype html>
+<!-- PROTOTYPE - NOT FOR PRODUCTION -->
+<!-- Question: Does steering a jammed bakery floor against tonight's price teach diminishing returns and cost curves without text, and is it fun for four weeks? -->
+<!-- Date: 2026-12-18 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Before Dawn</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #050820; overflow: hidden; touch-action: none; -webkit-user-select: none; user-select: none; }
+  canvas { display: block; touch-action: none; }
+  /* the town code a friend sent: typed or pasted on the title; placed by cards.js each frame */
+  #town { position: absolute; display: none; box-sizing: border-box; text-align: center; text-transform: uppercase;
+    font: bold 22px "Arial Rounded MT Bold", "Trebuchet MS", system-ui, sans-serif; letter-spacing: 6px;
+    color: #2a1c2c; background: #fbf7ee; border: 3px solid #2a1c2c; border-radius: 10px; outline: none;
+    -webkit-user-select: text; user-select: text; touch-action: auto; padding: 0; }
+  #town.bad { border-color: #e8584a; }
+</style>
+</head>
+<body>
+<input id="town" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Town code">
+<canvas id="game" aria-label="Before Dawn, a night bakery game. Call bakers, drag them to work, and get the bread on the van by dawn."></canvas>
+<script src="config.js"></script>
+<script src="sim.js"></script>
+<script src="draw.js"></script>
+<script src="world.js"></script>
+<script src="panels.js"></script>
+<script src="cards.js"></script>
+<script src="lease.js"></script>
+<script src="game.js"></script>
+<script src="selfcheck.js"></script>
+<script src="https://rizecomputerscience.github.io/rize-usage/rize-usage.js" defer></script>
+</body>
+</html>
